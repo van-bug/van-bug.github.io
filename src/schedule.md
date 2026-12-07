@@ -1,6 +1,6 @@
 # Schedule
 
-As a service to the community, local VanBUG and other bioinformatics events are posted to the [Calendar](https://calendar.google.com/calendar/embed?src=vanbioinfo%40gmail.com&ctz=America%2FVancouver). Regular in-person monthly meetings will be held monthly on Thursdays from 6:00pm to 8:00pm and are free and open to all.
+As a service to the community, local VanBUG and other bioinformatics events are posted to the [Calendar](https://calendar.google.com/calendar/embed?src=vanbioinfo%40gmail.com&ctz=America%2FVancouver). Regular in-person monthly meetings will be held monthly on Wednesdays from 5:00pm to 8:00pm and are free and open to all.
 
 <details class="vb-calendar" markdown>
 <summary>Subscribe to Calendar</summary>
@@ -11,45 +11,19 @@ As a service to the community, local VanBUG and other bioinformatics events are 
 
 </details>
 
-## Fall 2026
-
-/// html | div[class="timeline"]
-
-- ### [Sep 17th, 2026, Thursday](./archive/2026/2026-09-17.md)
-
-    :material-clock: 6:00pm - 8:00pm
-
-    :material-map-marker: **Location:** Vancouver General Hospital, Jimmy Pattison Pavilion South ([899 West 12th Ave., Vancouver, BC V5Z 1M9](https://maps.app.goo.gl/pvM16Frig5VjA9e69)), 1891 Lecture Theatre
-
-    Featured Speaker: Dr. Muhammad “Tuan” Amith
-
-    Trainee Speaker: Kristi Fourie
-
-- ### [Oct 22nd, 2026, Thursday](./archive/2026/2026-10-22.md)
-
-    :material-clock: 6:00pm - 8:00pm
-
-    :material-map-marker: **Location:** Gordon and Leslie Diamond Health Care Centre ([2775 Laurel St, Vancouver, BC V5Z 1M9](https://maps.app.goo.gl/bvXxcRMzUaC2cQkG7)), 1020 Lecture Theatre
-
-    Featured Speaker: Dr. Emilia Lim
-
-    Trainee Speaker: Asli Munzur
-
-- ### [Nov 19th, 2026, Thursday](./archive/2026/2026-11-19.md)
-
-    :material-clock: 6:00pm - 8:00pm
-
-    :material-map-marker: **Location:** Vancouver General Hospital, Jimmy Pattison Pavilion South ([899 West 12th Ave., Vancouver, BC V5Z 1M9](https://maps.app.goo.gl/pvM16Frig5VjA9e69)), 1891 Lecture Theatre
-
-    Featured Speaker: Dr. Maria Tokuyama
-
-    Trainee Speaker: Jeffrey Tang
-
-///
-
 ## Spring 2027
 
 /// html | div[class="timeline"]
+
+- ### [Jan 20th, 2027, Wednesday](./archive/2027/2027-01-20.md)
+
+    :material-clock: 5:00pm - 8:00pm
+
+    :material-map-marker: **Location:** Vancouver General Hospital, Jimmy Pattison Pavilion South ([899 West 12th Ave., Vancouver, BC V5Z 1M9](https://maps.app.goo.gl/pvM16Frig5VjA9e69)), 1891 Lecture Theatre
+
+    Featured Speaker: Andrew Roth
+
+    Trainee Speaker: Kyle Ngo
 
 - ### [Feb 2nd, 2027, Tuesday](./archive/2027/2027-02-02.md)
 
@@ -58,5 +32,35 @@ As a service to the community, local VanBUG and other bioinformatics events are 
     :material-map-marker: **Location:** UBC
 
     Panel: Computational Biology Beyond the Lab
+
+- ### [Feb 17th, 2027, Wednesday](./archive/2027/2027-02-17.md)
+
+    :material-clock: 5:00pm - 8:00pm
+
+    :material-map-marker: **Location:** Vancouver General Hospital, Jimmy Pattison Pavilion South ([899 West 12th Ave., Vancouver, BC V5Z 1M9](https://maps.app.goo.gl/pvM16Frig5VjA9e69)), 1891 Lecture Theatre
+
+    Featured Speaker: David Burstein
+
+    Trainee Speaker: TBA
+
+- ### [Mar 17th, 2027, Wednesday](./archive/2027/2027-03-17.md)
+
+    :material-clock: 5:00pm - 8:00pm
+
+    :material-map-marker: **Location:** Vancouver General Hospital, Jimmy Pattison Pavilion South ([899 West 12th Ave., Vancouver, BC V5Z 1M9](https://maps.app.goo.gl/pvM16Frig5VjA9e69)), 1891 Lecture Theatre
+
+    Featured Speaker: TBA
+
+    Trainee Speaker: Moritz Aubermann
+
+- ### [Apr 28th, 2027, Wednesday](./archive/2027/2027-04-28.md)
+
+    :material-clock: 5:00pm - 8:00pm
+
+    :material-map-marker: **Location:** Vancouver General Hospital, Jimmy Pattison Pavilion South ([899 West 12th Ave., Vancouver, BC V5Z 1M9](https://maps.app.goo.gl/pvM16Frig5VjA9e69)), 1891 Lecture Theatre
+
+    Featured Speaker: TBA
+
+    Trainee Speaker: Johnathan Wong
 
 ///
